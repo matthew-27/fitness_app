@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Stride",
+    "slug": "stride-assessments",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-localization",
+        {
+          "supportedLocales": [
+            "en",
+            "zh-Hant"
+          ]
+        }
+      ]
+    ],
+    "icon": "./assets/icon.png",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
