@@ -1,1 +1,1 @@
-Fitness App
+README for the Fitness App
